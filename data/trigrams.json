@@ -1,0 +1,93 @@
+{
+  "_description": "先天八卦数据，二进制编码：阳爻=1，阴爻=0，从下到上",
+  "trigrams": [
+    {
+      "id": "qian",
+      "name": "乾",
+      "symbol": "☰",
+      "binary": "111",
+      "decimal": 7,
+      "nature": "天",
+      "element": "金",
+      "attribute": "健",
+      "description": "天行健，君子以自强不息"
+    },
+    {
+      "id": "dui",
+      "name": "兑",
+      "symbol": "☱",
+      "binary": "110",
+      "decimal": 6,
+      "nature": "泽",
+      "element": "金",
+      "attribute": "悦",
+      "description": "丽泽兑，君子以朋友讲习"
+    },
+    {
+      "id": "li",
+      "name": "离",
+      "symbol": "☲",
+      "binary": "101",
+      "decimal": 5,
+      "nature": "火",
+      "element": "火",
+      "attribute": "丽",
+      "description": "明两作离，大人以继明照于四方"
+    },
+    {
+      "id": "zhen",
+      "name": "震",
+      "symbol": "☳",
+      "binary": "100",
+      "decimal": 4,
+      "nature": "雷",
+      "element": "木",
+      "attribute": "动",
+      "description": "洊雷震，君子以恐惧修省"
+    },
+    {
+      "id": "xun",
+      "name": "巽",
+      "symbol": "☴",
+      "binary": "011",
+      "decimal": 3,
+      "nature": "风",
+      "element": "木",
+      "attribute": "入",
+      "description": "随风巽，君子以申命行事"
+    },
+    {
+      "id": "kan",
+      "name": "坎",
+      "symbol": "☵",
+      "binary": "010",
+      "decimal": 2,
+      "nature": "水",
+      "element": "水",
+      "attribute": "险",
+      "description": "水洊至，习坎；君子以常德行，习教事"
+    },
+    {
+      "id": "gen",
+      "name": "艮",
+      "symbol": "☶",
+      "binary": "001",
+      "decimal": 1,
+      "nature": "山",
+      "element": "土",
+      "attribute": "止",
+      "description": "兼山艮，君子以思不出其位"
+    },
+    {
+      "id": "kun",
+      "name": "坤",
+      "symbol": "☷",
+      "binary": "000",
+      "decimal": 0,
+      "nature": "地",
+      "element": "土",
+      "attribute": "顺",
+      "description": "地势坤，君子以厚德载物"
+    }
+  ]
+}
